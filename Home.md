@@ -86,6 +86,10 @@ The working computer demo is shown here:
 
 https://youtu.be/4eKGUvOeOk8
 
+The working pi demo is here:
+
+https://youtu.be/jSauC5UY_DA
+
 In conclusion speech processing is still a developing field, however, with the availability of Amazon and Google API libraries, can be implemented well on hobbyist systems. The equipment need not be expensive, the microphone used with the pi is a simple $5 USB microphone and produce similar error rates to another $20 microphone.
 
 Further work could be done in integrating outputs. The current program can be utilised in many ways but was primarily designed for home security. This would require using the RPi.GPIO library and the commands outlined in the supporting documentation. https://sourceforge.net/p/raspberry-gpio-python/wiki/BasicUsage/ The keyboard interrupt could also be changed for a word prompt, however, this would increase API calls in a noisy environment.  This could be implemented by carefully adjusting the threshold for recording the system. This would allow the system to be completely hands-free. More webwork could also be carried out to allow the use of a remote microphone, however, this would compromise the home security aspect.  
