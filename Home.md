@@ -2,7 +2,7 @@
 This a project by Angus Maclean completed as undergraduate research while on placement at Georgia Institute of Technology under the supervision of Dr James Hamblen. 
 The project began by completing a tutorial task from ECE4180 to implement Alexa on a Raspberry Pi zero. This was completed by following the tutorial shown below and setting up an Amazon developer account. 
 https://lifehacker.com/the-simplest-way-to-build-a-raspberry-pi-powered-amazon-1794218212
-![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F248797%2Fpexels-photo-248797.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26h%3D350&imgrefurl=https%3A%2F%2Fwww.pexels.com%2Fsearch%2Fnature%2F&docid=ShwNVOdFBcmkxM&tbnid=0BGSuulMzOpmDM%3A&vet=10ahUKEwiI6_24xujaAhXqV98KHWnyB60QMwiuASgAMAA..i&w=875&h=350&bih=576&biw=1584&q=images&ved=0ahUKEwiI6_24xujaAhXqV98KHWnyB60QMwiuASgAMAA&iact=mrc&uact=8)
+
 
 This was achieved however results were unreliable with a Scottish accent and it was felt this would produce problems down the road.  However, following this the USB microphone was configured and taking good recordings.
 
